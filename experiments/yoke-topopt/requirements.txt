@@ -1,0 +1,10 @@
+# Isolated spike deps — NEVER promote these to the repo's requirements.txt or
+# requirements-dev.txt. This experiment is intentionally torch-free.
+#
+# The spike's go/no-go (see docs/DESIGN-LOG.md) is that dl4to / "dl4to4ocp" is a
+# no-go: dl4to4ocp does not exist, dl4to is git-only + drags a multi-GB
+# torch/vtk/pyvista stack, and its output is a voxel density field, not B-rep.
+# So this TO pass is run with a classic pure-numpy SIMP instead — numpy +
+# matplotlib only, both already in the dev env. No new dependency footprint.
+numpy>=1.26
+matplotlib>=3.8

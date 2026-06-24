@@ -6,6 +6,48 @@ just the result. Newest entries at the top.
 
 ---
 
+## 2026-06-24 — SPIKE (branch `spike/yoke-topopt`): topology optimization — NO-GO on dl4to
+
+Exploratory spike, **branch-isolated, not merged to main**. Question: is
+`dl4to4ocp` worth bringing into the yoke form pass? Answer: **no.** Everything
+lives in `experiments/yoke-topopt/` with its own torch-free requirements; nothing
+touched the build pipeline, `requirements.txt`, or `requirements-dev.txt`.
+
+**Dependency footprint — disqualifying.**
+- `dl4to4ocp` (the named tool) **does not exist** — no PyPI project, no GitHub
+  repo (`dl4to/dl4to4ocp` → 404). There is no OCP/cadquery bridge.
+- `dl4to` itself is **not pip-installable** (PyPI page exists, zero distributions;
+  git-only `pip install git+…`), v0.0.1 research code from U Bremen, last commit
+  2024-11. It declares `torch numpy scipy plotly matplotlib pandas scikit-image
+  pyvista vtk` with a pinned old `pyvista==0.38.1` — a **multi-GB deep-learning +
+  VTK stack** for a 4-part FDM headphone. Not proportionate.
+
+**Output can't survive our constraints.** dl4to is voxel-grid SIMP / neural TO —
+it emits a **density field, not B-rep**. Turning that into a printable yoke means
+a mesh→surface→solid reconstruction we deliberately don't do (the documented
+no-render→engineered-CAD boundary in `design-pipeline.md`), and then it still has
+to be re-imposed with 3 mm walls, ≤45° overhangs, and stress *along* layer lines —
+none of which a density blob respects.
+
+**Is the current yoke worse than a TO one? Not in the way TO helps.** The yoke
+carries a light headband clamp (~5 N/side), so it's **stiffness- and
+print-orientation-driven**, not mass-driven — mass minimization (TO's strength)
+isn't the binding constraint. To actually *eyeball* TO value I ran a classic SIMP
+in **pure numpy** (≈150 lines, no torch, zero new deps — `topopt_yoke.py`):
+loaded the pivot eye, fixed the hub/top, vol≈0.4. It converged (compliance
+104→6.7) and the layout concentrates material on the **outboard pivot→hub load
+path**, voiding the inboard side — i.e. a uniform straight bar over-builds the
+inboard edge. A genuinely useful *shape hint* for the eventual hand-authored yoke
+form pass, captured at zero dependency cost.
+
+**Conclusion / recommendation.** Don't adopt dl4to (or chase the non-existent
+dl4to4ocp). If TO guidance is ever wanted, keep a light numpy/scipy SIMP in
+`experiments/` as a shape-hint generator — never a pipeline dep, never auto-CAD.
+The hint (relieve the inboard side, keep the outboard spar) goes into the yoke
+form pass by hand. **Branch stays unmerged** as the record of the experiment.
+
+---
+
 ## 2026-06-24 — build.py emits a hardware BOM (BOM.md)
 
 `build.py` now writes `BOM.md` (new `bom.py`) on a full build — part of the open
