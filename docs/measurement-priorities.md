@@ -60,8 +60,12 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
   datasheet above a few hundred hertz, not to tune.
 - **Donor headphone (his idea, 2026-12-14):** a stock headphone whose cups, headband, yokes and pads we keep,
   swapping in our printed baffle and driver. A faster test bed than printing the whole Daily Driver.
-  His words: *"Finding the right headphone for this is going to be interesting."* Candidates in the next
-  section of this conversation's notes are unverified until a teardown is checked.
+  His words: *"Finding the right headphone for this is going to be interesting."* What a donor needs: cups
+  that open with screws, not glue; a baffle we can replace with a printed one; spare parts sold separately;
+  common enough that others can repeat the test. Candidates, all unverified until a teardown is checked:
+  Beyerdynamic DT 770/880/990 (the family this design already follows; Beyer sells spare parts; a Head-Fi
+  modder calls it durable and easy to mod), Philips SHP9500, Superlux HD 668B and Samson SR850 (cheap 50 mm
+  class, sizes from memory).
 - Caliper changes these steps need are logged in `~/Projects/caliper/docs/BACKLOG.md` (impedance, raw driver
   numbers, a fixture field on every capture).
 
