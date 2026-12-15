@@ -31,6 +31,24 @@ and most of `params.py` regenerates coherently.
 | Baffle screw head height | insert/counterbore depth floor | Caliper the M3 head |
 | Damping material + mass | acoustic tuning (later) | Scale + notes |
 
+## Driver sound measurements: plan, 2026-12-14
+
+The tables above are calipers. This is the sound side, starting with the Peerless HPD-50N25PR00-32. Jamey:
+*"They're common so doing measurements and testing with them could be helpful, especially if I publish
+findings."* A common driver measured three ways, against its own datasheet, is worth publishing.
+Same order for every later driver (his Kingstate samples, Pablo's 40 mm and older single-sided 70 mm planars).
+
+| Step | What | Gear | Status |
+|---|---|---|---|
+| A | **Impedance in free air** → Re, Fs, Qts, compared with the datasheet (Re 31 Ω, Fs 64 Hz, Qts 0.53) | REW (free) impedance mode, a two-input interface, one reference resistor (about 100 Ω, 1 %), clip leads | Plan only; Caliper v1 doesn't do impedance |
+| B | **Bare driver on the EARS Pro**: a printed flat test plate that holds the driver and seats on the EARS like a headphone | The plate, drawn here in CadQuery once the EARS coupler face is measured | Plan only; needs the coupler dimensions |
+| C | **In the Daily Driver cup** on the EARS Pro, then tuning | The first printed cup and baffle | Waits on a printer |
+
+- A and B use the same plate and the same setup for every driver, so results compare from driver to driver.
+- The plate is a new fixture: when it's first used, it gets an entry in `warren-labs/measurements/RIG.md`,
+  and its captures are kept apart from the headphone corpus.
+- To measure for the plate: the EARS Pro coupler face (outer size, flat area, how a headphone pad seats).
+
 ## What's currently a guess (so you know what you're de-risking)
 
 From the DESIGN-LOG, these ship as `ESTIMATE`/`TBD` today and want Tier-1/2 numbers:
