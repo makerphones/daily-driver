@@ -1,6 +1,6 @@
 # Daily Driver
 
-An open-source **40 mm open-back headphone** you can build yourself, modify, and
+An open-source **50 mm open-back headphone** (a printed ring takes a 40 mm driver too) you can build yourself, modify, and
 make your own. Parametric CAD — change a driver, a pad, or a head size and the
 model follows. A project of [MakerPhones](https://makerphones.com) / Warren Labs.
 

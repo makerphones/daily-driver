@@ -20,11 +20,12 @@ def make_driver() -> cq.Workplane:
     bd = P.driver_body_depth
 
     drv = cq.Workplane("XY").circle(od / 2).extrude(-bd)           # basket z(-bd..0); rim = the mount
-    # diaphragm dome — a low cone firing +Z
-    dome = cq.Solid.makeCone(
-        P.driver_diaphragm_diameter / 2, P.driver_diaphragm_diameter * 0.15,
-        P.driver_dome_proud, cq.Vector(0, 0, 0), cq.Vector(0, 0, 1))
-    drv = drv.union(cq.Workplane(obj=dome))
+    # diaphragm dome — a low cone firing +Z (none when the front face is flat)
+    if P.driver_dome_proud > 0:
+        dome = cq.Solid.makeCone(
+            P.driver_diaphragm_diameter / 2, P.driver_diaphragm_diameter * 0.15,
+            P.driver_dome_proud, cq.Vector(0, 0, 0), cq.Vector(0, 0, 1))
+        drv = drv.union(cq.Workplane(obj=dome))
     # rear magnet
     drv = drv.union(
         cq.Workplane("XY").workplane(offset=-bd)

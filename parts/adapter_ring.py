@@ -6,9 +6,9 @@ Step-down driver adapter ring — accessory, "design big, adapt down".
 
 A printed ring that drops into a baffle built for a LARGER driver and presents a
 seat + aperture for a SMALLER one, so one baffle can host several driver sizes
-with no reprint — a real driver-testing workflow. This is a WORKED EXAMPLE
-(50 mm-class host → the 40 mm reference driver); it does NOT change the reference
-build, whose driver stays driver_od=42. Its params are the adapter_* set.
+with no reprint. Since 2026-12-14 the host IS the reference build (the 50 mm
+Peerless): the ring copies that driver's envelope, so the same recess and the same
+clamp hold it, and it carries the 40 mm reference driver. Params: adapter_*.
 
 Frame: BACK at z=0, FRONT at z=adapter_height. The small driver drops into the
 back pocket and seats on the front ledge; sound exits the front aperture. The ring
@@ -25,7 +25,7 @@ from params import P
 
 def make_adapter_ring() -> cq.Workplane:
     host_r = P.adapter_host_diameter / 2          # OD: fits the host baffle recess
-    target_r = P.adapter_target_driver_od / 2     # back pocket for the smaller driver
+    target_r = (P.adapter_target_driver_od + P.driver_cutout_tolerance) / 2  # back pocket for the smaller driver
     ap_r = P.adapter_target_aperture / 2          # front aperture (derives from target od)
     h = P.adapter_height
     seat = P.adapter_seat_thickness               # front seat floor the driver rests on

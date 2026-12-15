@@ -251,7 +251,8 @@ class Params:
     # (Driver-fit dims are REF / driver-measured-pending.)
     driver_clamp_count: int = 3              # SET  3-ear clamp (matches the prototype)
     driver_clamp_bolt_circle: float = 60.0   # SET  bcd (r30): between vents (r26) + frame holes (r35)
-    driver_clamp_inner_diameter: float = 34.0  # SET  open centre — clears the magnet; shoulder catches the rim
+    driver_clamp_inner_diameter: float = 38.0  # SET  open centre — clears the ~34 Peerless magnet; the shoulder
+                                             #   catches the 50 mm rim, OR the adapter ring + the 39.5 driver's rim (was 34)
     driver_clamp_recess_clearance: float = 0.4  # SET  driver OD ↔ ring recess (the driver nests in)
     driver_clamp_recess_depth: float = 2.0   # SET  how far the driver nests into the ring
                                              #   (≈ the basket that protrudes behind the baffle)
@@ -280,22 +281,26 @@ class Params:
     guard_thickness: float = 1.5          # ESTIMATE  guard rib thickness (Z); thinned to fit the lamina
     guard_hub_diameter: float = 6.0       # ESTIMATE  small center hub to tie the spokes
 
-    # ---- Driver (MEASURED 2026-06-26 + COMMON-40 mm ASSUMPTIONS) -------------
+    # ---- Driver: Peerless by Tymphany HPD-50N25PR00-32, 50 mm (2026-12-14) --
+    # Switched from the 40 mm reference driver (maker's call 2026-12-14). Values are
+    # DATASHEET (Rev1 product sheet, printed June 2024) unless marked. The old 40 mm
+    # numbers are kept in the comments; that driver is now hosted by the adapter ring.
+    # ---- (was) Driver (MEASURED 2026-06-26 + COMMON-40 mm ASSUMPTIONS) -------
     # driver_od/body_depth/magnet are measured off a real 40 mm driver; the dome/diaphragm figures
     # are set to the COMMON 40 mm dynamic-driver range (typical consumer: diaphragm ~34–38, dome
     # ~1–2 mm proud, ONE-WAY excursion ~0.3–0.6, ~32 Ω / ~100 dB·mW) as deliberate placeholders
     # until the real TEST DRIVERS are measured. They drive the baffle hub thickness + guard clearance.
-    driver_od: float = 39.5               # MEASURED  outermost frame dia (the "40 mm" driver)
-    driver_diaphragm_diameter: float = 34.0  # ASSUMPTION  diaphragm/dome (common 40 mm; < the 39.5 frame, guard clears it)
-    driver_body_depth: float = 5.0        # MEASURED  driver height on the outside (the basket)
-    driver_dome_proud: float = 1.5        # ASSUMPTION  dome proud of the frame at REST (common 40 mm ~1–2 mm)
-    driver_dome_excursion: float = 0.5    # ASSUMPTION  forward DYNAMIC dome travel — common 40 mm headphone one-way
+    driver_od: float = 49.9               # DATASHEET  Ø50 +0/−0.2 → 49.9 mid-tolerance (40 mm ref was 39.5 MEASURED)
+    driver_diaphragm_diameter: float = 45.0  # CALCULATED  from datasheet Sd 15.9 cm² (40 mm ref was 34 ASSUMPTION)
+    driver_body_depth: float = 7.0        # DATASHEET  7 ±0.1 body (40 mm ref was 5.0 MEASURED)
+    driver_dome_proud: float = 0.0        # DATASHEET  drawing shows a flat front face; MEASURE (40 mm ref was 1.5)
+    driver_dome_excursion: float = 1.1    # DATASHEET  Xmax 1.1 (Xmech 1.25); was 0.5 ASSUMPTION for 40 mm. Forward DYNAMIC dome travel — common 40 mm headphone one-way
                                           #   Xmax ~0.3–0.6 mm (was a conservative 1.0 placeholder). The guard must
                                           #   clear the dome's forward-most position; MEASURE on the real test driver.
     # Driver MOCKUP dims (parts/driver.py) — a representative driver shown in the
     # assembly so the driver↔baffle↔clamp fit reads. The magnet sits behind the basket.
-    driver_magnet_diameter: float = 27.0  # MEASURED  rear magnet OD
-    driver_magnet_depth: float = 3.0      # MEASURED  rear magnet height
+    driver_magnet_diameter: float = 34.0  # ESTIMATE  not dimensioned; ~34 scaled off the drawing. MEASURE (40 mm ref 27)
+    driver_magnet_depth: float = 3.0      # DATASHEET  10 ±0.2 overall − 7 body (40 mm ref also 3.0)
     driver_cutout_tolerance: float = 0.3  # ESTIMATE  fit allowance on the recess
     driver_seat_ledge: float = 2.5        # ESTIMATE  radial frame seat (per side); aperture =
                                           #   od − 2·this = 34.5, so the 34 diaphragm clears it
@@ -304,17 +309,17 @@ class Params:
     # See DESIGN-LOG. Kept here so the param surface is ready before the geometry is.
     driver_aperture_shape: str = "round"  # ESTIMATE  only "round" is built today
 
-    # ---- Step-down adapter ring (accessory; "design big, adapt down") --------
-    # A printed ring so a baffle built for a LARGER driver can host a smaller one
-    # with NO reprint — a real driver-testing workflow. Worked example: a 50 mm-
-    # class host hosting the 40 mm reference driver. INDEPENDENT of the reference
-    # build (driver_od stays 42). All ESTIMATE. NOTE: a step-down ring changes the
-    # front cavity / adds a step — NOT acoustically neutral; ring variants are
-    # REW-loop items (see DESIGN-LOG), not a free swap.
-    adapter_host_diameter: float = 50.0     # ESTIMATE  host baffle recess the ring drops into
-    adapter_target_driver_od: float = 42.0  # ESTIMATE  smaller driver it adapts to (40 mm class)
-    adapter_height: float = 6.0             # ESTIMATE  ring height (shims the driver-depth delta)
-    adapter_seat_thickness: float = 2.0     # ESTIMATE  front seat floor the driver rests on
+    # ---- 40 mm adapter ring (2026-12-14: "design big, adapt down") ----------
+    # The baffle is built for the 50 mm Peerless. This printed ring has the SAME
+    # outside envelope as that driver (diameter and body depth), so it drops into the
+    # same recess and the SAME clamp holds it. A 40 mm driver sits in its back pocket
+    # on a front ledge; the clamp shoulder (Ø38) also overlaps the 39.5 driver's rim.
+    # One baffle and one clamp serve both sizes. A step-down ring lengthens the front
+    # cavity, so it is NOT acoustically neutral: measure each driver in its ring.
+    adapter_target_driver_od: float = 39.5      # MEASURED  the 40 mm reference driver (2026-06-26)
+    adapter_target_body_depth: float = 5.0      # MEASURED  its body depth
+    adapter_seat_thickness: float = 2.0         # SET  front ledge the 40 mm driver rests on
+    # adapter_host_diameter / adapter_height DERIVE from the main driver (see helpers).
 
     # ---- Fork / yoke ---------------------------------------------------------
     yoke_pivot_centres: float = 98.0      # ESTIMATE  pivot_centres (hole-to-hole);
@@ -619,6 +624,16 @@ class Params:
         # baffle-back boss height = how far the driver protrudes behind the back face
         # = body_depth − the shallow seat. Derived so it tracks driver_recess_depth.
         return self.driver_body_depth - self.driver_recess_depth
+
+    @property
+    def adapter_host_diameter(self) -> float:
+        # the ring's OD = the main driver's OD, so it fits the same recess + clamp.
+        return self.driver_od
+
+    @property
+    def adapter_height(self) -> float:
+        # the ring's height = the main driver's body depth (same clamp standoff).
+        return self.driver_body_depth
 
     @property
     def adapter_target_aperture(self) -> float:

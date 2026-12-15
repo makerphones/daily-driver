@@ -6,6 +6,34 @@ just the result. Newest entries at the top.
 
 ---
 
+## 2026-12-14 — Driver switched to the 50 mm Peerless; a ring takes a 40 mm driver
+
+Maker's call: build around the **Peerless by Tymphany HPD-50N25PR00-32** (50 mm, 32 Ω), which is in stock at
+DigiKey in quantity, and keep the option of a good 40 mm driver later. His words: *"let's switch it but could we
+build it so that it could also accommodate a 40mm if we find a good option?"*
+
+**Driver numbers** come from the Rev1 product sheet (printed June 2024): Ø50 +0/−0.2 frame (set 49.9), 7 ±0.1 body,
+10 ±0.2 overall with the rear magnet cup (so magnet depth 3), flat front face (dome proud 0), Xmax 1.1 used as the
+forward excursion. Diaphragm 45 mm is calculated from Sd 15.9 cm². The magnet diameter is not dimensioned: 34 is
+scaled off the drawing, an ESTIMATE to measure. The 40 mm reference numbers stay in the params comments.
+
+**How the 40 mm fits:** the adapter ring now copies the 50 mm driver's envelope (OD = `driver_od`, height =
+`driver_body_depth`, both derived), so it drops into the same baffle recess and the same clamp holds it. The 40 mm
+driver (39.5 MEASURED) sits in the ring's back pocket on a 2 mm front ledge; the pocket depth (5.0) matches its
+body. The clamp's open centre went from Ø34 to Ø38: it clears the ~34 Peerless magnet and still overlaps the
+39.5 driver's rim, so one baffle and one clamp hold either driver. New hard checks: ring pocket depth, clamp
+catches the 40 mm rim, clamp clears the magnet.
+
+**Not acoustically neutral:** the ring puts the 40 mm diaphragm 2 mm further back and adds a step in front of it.
+Measure each driver in its own setup; don't assume the tuning carries over.
+
+**Also:** the driver mockup no longer builds a dome when `driver_dome_proud` is 0 (it failed on a zero-height cone).
+
+Gate: PASS, 0 hard, 0 soft. Build: 17/17. Nothing printed; nothing ordered.
+
+**To measure when the Peerless arrives:** magnet diameter, front face (really flat?), whether the rear tuning
+paper sits inside the clamp's Ø38 opening, and the true OD against the 49.9 seat.
+
 ## 2026-06-28 — Cup back: CONVEX DOMED form (was cylinder + plain roundover)
 
 Maker: the cup wall→back transition is abrupt/clunky (a straight cylinder meeting the flat grille face via

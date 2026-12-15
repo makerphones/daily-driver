@@ -277,6 +277,13 @@ def main():
     adapter_wall = (P.adapter_host_diameter - P.adapter_target_driver_od) / 2
     r.hard(adapter_wall >= MIN_WALL, "adapter-ring-wall",
            f"ring wall {adapter_wall:.1f} mm >= {MIN_WALL} mm")
+    pocket = P.adapter_height - P.adapter_seat_thickness
+    r.hard(pocket >= P.adapter_target_body_depth - 0.2, "adapter-pocket-depth",
+           f"ring pocket {pocket:.1f} mm holds the 40 mm driver body {P.adapter_target_body_depth} mm")
+    r.hard(P.driver_clamp_inner_diameter < P.adapter_target_driver_od, "adapter-clamp-catches-driver",
+           f"clamp inner Ø{P.driver_clamp_inner_diameter} < 40 mm driver Ø{P.adapter_target_driver_od}")
+    r.hard(P.driver_clamp_inner_diameter > P.driver_magnet_diameter + 2, "clamp-clears-magnet",
+           f"clamp inner Ø{P.driver_clamp_inner_diameter} clears magnet Ø{P.driver_magnet_diameter} by >= 1 mm a side")
     adapter_seat = (P.adapter_target_driver_od - P.adapter_target_aperture) / 2
     r.hard(adapter_seat >= MIN_WALL, "adapter-seat-ledge",
            f"seat ledge {adapter_seat:.1f} mm >= {MIN_WALL} mm")
