@@ -14,7 +14,7 @@ hardware are in [`BOM.md`](../BOM.md); this list doesn't repeat them.
 | Item | Have? | Buy | Note |
 |---|---|---|---|
 | NSC housing, headband, drivers, damping (the AliExpress order) | | in the cart; order not confirmed | `warren-labs/docs/hardware/sourcing-outreach-2026-12.md` |
-| 5 × Peerless HPD-50N25PR00-32 | | DigiKey $53.45 | the main driver |
+| 6 × Peerless HPD-50N25PR00-32 | | in the DigiKey cart, $78.33 with shipping and tariff; not ordered | the main driver |
 | Small Phillips and hex screwdrivers (#0, #1; 1.5 to 3 mm hex) | ✓ | ~$15 | the housing is screwed together |
 | Soldering iron, temperature controlled, with a fine tip | ✓ | | driver leads are thin |
 | Solder: 63/37 or SAC, 0.5 to 0.8 mm, with flux | ✓ | ~$15 | |
