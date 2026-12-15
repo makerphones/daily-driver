@@ -34,6 +34,8 @@ Gate: PASS, 0 hard, 0 soft. Build: 17/17. Nothing printed; nothing ordered.
 **To measure when the Peerless arrives:** magnet diameter, front face (really flat?), whether the rear tuning
 paper sits inside the clamp's Ø38 opening, and the true OD against the 49.9 seat.
 
+---
+
 ## 2026-06-28 — Cup back: CONVEX DOMED form (was cylinder + plain roundover)
 
 Maker: the cup wall→back transition is abrupt/clunky (a straight cylinder meeting the flat grille face via
