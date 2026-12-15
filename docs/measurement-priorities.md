@@ -40,7 +40,7 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
 
 | Step | What | Gear | Status |
 |---|---|---|---|
-| A | **Impedance in free air** → Re, Fs, Qts, compared with the datasheet (Re 31 Ω, Fs 64 Hz, Qts 0.53) | REW (free) impedance mode, a two-input interface, one reference resistor (about 100 Ω, 1 %), clip leads | Plan only; Caliper v1 doesn't do impedance |
+| A | **Impedance in free air** → Re, Fs, Qts, compared with the datasheet (Re 31 Ω, Fs 64 Hz, Qts 0.53) | The jig already designed in `caliper/docs/IMPEDANCE-JIG.md` (100 Ω sense resistor, under $20, a separate interface); REW meanwhile | Caliper's engine has the math; wiring it in is backlog #1 |
 | B | **Bare driver on the EARS Pro**: a printed flat test plate that holds the driver and seats on the EARS like a headphone | The plate, drawn here in CadQuery once the EARS coupler face is measured | Plan only; needs the coupler dimensions |
 | C | **In the Daily Driver cup** on the EARS Pro, then tuning | The first printed cup and baffle | Waits on a printer |
 
@@ -48,6 +48,14 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
 - The plate is a new fixture: when it's first used, it gets an entry in `warren-labs/measurements/RIG.md`,
   and its captures are kept apart from the headphone corpus.
 - To measure for the plate: the EARS Pro coupler face (outer size, flat area, how a headphone pad seats).
+- Optional, his plywood baffle: 12 × 12 in, about 1.5 in thick, rounded back edge, takes a printed plate about
+  4 in across. It answers a different question from step B: the driver on its own in open air, which is how
+  Peerless drew its datasheet curve (2.83 V at 1 m). Step B is what predicts the headphone. Limits (estimates):
+  a 12 in baffle only acts like an infinite one above roughly 1 kHz, the 4 × 6 × 8 ft room adds reflections,
+  and it needs a measurement mic separate from the EARS. Use it to check the driver against its datasheet,
+  not to tune.
+- Caliper changes these steps need are logged in `~/Projects/caliper/docs/BACKLOG.md` (impedance, raw driver
+  numbers, a fixture field on every capture).
 
 ## What's currently a guess (so you know what you're de-risking)
 
