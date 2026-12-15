@@ -78,9 +78,24 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
   His words: *"Finding the right headphone for this is going to be interesting."* What a donor needs: cups
   that open with screws, not glue; a baffle we can replace with a printed one; spare parts sold separately;
   common enough that others can repeat the test. Candidates, all unverified until a teardown is checked:
-  Beyerdynamic DT 770/880/990 (the family this design already follows; Beyer sells spare parts; a Head-Fi
-  modder calls it durable and easy to mod), Philips SHP9500, Superlux HD 668B and Samson SR850 (cheap 50 mm
-  class, sizes from memory).
+  see the ranking below.
+- **Donor ranking, researched 2026-12-14 (ranking is Claude's judgement; fit for a 50 × 10 mm driver is
+  unverified in every case):**
+  1. **Fostex T50RP mk3:** the baffle is a separate plate screwed to the cup, and Fostex sold it as a part
+     (1412003700, $15.90 at Full Compass, mostly out of stock). Biggest mod scene, including Dan Clark's
+     "Open Alpha" printed parts that use the stock headband and hardware (M2.5 × 8 and M2.5 × 6 screws, per a
+     forum post). Catch: the mk4 housing was redesigned, so mk3 parts may not fit it.
+  2. **Beyerdynamic DT 770 Pro:** best factory parts support: driver system €48.70, headband €9.30, pads €21,
+     service kit €7 (beyerdynamic EU). He has many Beyer parts already. Catch: no screws; the driver is glued
+     and the baffle is a press-fit ring, so a printed baffle has to copy that fit. Closed back.
+  3. **Audio-Technica ATH-M50x:** the driver plate is held by 4 screws (iFixit teardown); official driver
+     $26.35 at Full Compass. Closed back.
+  4. **Sennheiser HD 600/650:** official spares with exploded views, but clips, not screws, and $450 new.
+  5. **Philips SHP9500, Superlux HD 668B:** already 50 mm drivers, cheap, but no spare parts and glue is likely.
+  Only the Sony MDR-7506 and AKG K240 had a published service manual or parts sheet, and both use smaller
+  drivers. Key sources: fullcompass.com/prod/528524,
+  head-fi.org thread 825868 (Open Alpha), europe.beyerdynamic.com/spare-parts,
+  ifixit.com/Teardown/Audio-Technica+ATH-M50x+Teardown/135646.
 - Caliper changes these steps need are logged in `~/Projects/caliper/docs/BACKLOG.md` (impedance, raw driver
   numbers, a fixture field on every capture).
 
