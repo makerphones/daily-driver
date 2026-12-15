@@ -265,6 +265,10 @@ target. Treated as a **candidate**, not locked: the baffle stays parametric so t
 driver is confirmed late (smooth response without aggressive peaks above ~3 kHz, ideally with a
 published measurement from another builder). Mount with damping and a rear air space.
 
+> **Availability, checked 2026-12-14:** the HPD-40N16PET00-32 is discontinued. Its replacement, the
+> HPD-40N16PEK04-32, isn't due in stock at DigiKey until about July 2027. This design now uses the **50 mm Peerless
+> HPD-50N25PR00-32**, and a printed ring takes a 40 mm driver.
+
 ### Ear pads
 
 - **Dekoni Audio Universal 100 mm** (Beyer-type) — outer foam **⌀100 mm**, ear opening **⌀60 mm**

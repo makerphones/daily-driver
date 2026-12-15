@@ -76,15 +76,14 @@ python build.py
 
 ## Current state
 
-**PAUSED, and no longer the flagship.** First Chair — the on-ear sibling, forked
+**In active design around the 50 mm Peerless; not the flagship.** First Chair — the on-ear sibling, forked
 from this repo — replaced Daily Driver in that role on **2026-08-06**, on the
 bill of materials rather than the design: ~$60–70 of hardware across eight
-suppliers is the wrong first rung of a learning path. **Resequenced, not
-abandoned. Do not delete anything here.**
+suppliers is the wrong first rung of a learning path. **Do not delete anything here.**
 
 `cup` and `baffle` produce valid first-pass solids; `yoke` and `slider` are real
-geometry too (see above). **Nothing has been print-verified.** If work resumes,
-the next step is unchanged: build, sanity-check proportions, then print the baffle
+geometry too (see above). **Nothing has been print-verified.** The
+next step: build, sanity-check proportions, then print the baffle
 against a real driver.
 
 ## Distribution
