@@ -9,11 +9,11 @@ How to use it: go through the shop with this list and tick **Have** first. Buy o
 stage you're starting. Prices are estimates **[E]** unless a source is named. Part numbers for the Daily Driver
 hardware are in [`BOM.md`](../BOM.md); this list doesn't repeat them.
 
-## Stage 1: the NSC test bed (arrives in about two weeks)
+## Stage 1: the NSC test bed (about two weeks after ordering)
 
 | Item | Have? | Buy | Note |
 |---|---|---|---|
-| NSC housing, headband, drivers, damping (the AliExpress order) | | ordered | `warren-labs/docs/hardware/sourcing-outreach-2026-12.md` |
+| NSC housing, headband, drivers, damping (the AliExpress order) | | in the cart; order not confirmed | `warren-labs/docs/hardware/sourcing-outreach-2026-12.md` |
 | 5 × Peerless HPD-50N25PR00-32 | | DigiKey $53.45 | the main driver |
 | Small Phillips and hex screwdrivers (#0, #1; 1.5 to 3 mm hex) | ✓ | ~$15 | the housing is screwed together |
 | Soldering iron, temperature controlled, with a fine tip | ✓ | | driver leads are thin |

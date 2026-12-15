@@ -7,10 +7,10 @@ model follows. A project of [MakerPhones](https://makerphones.com) / Warren Labs
 > **🧊 Spin it in 3D** — inspect the assembly in your browser before you build:
 > **[live 3D preview →](https://makerphones.github.io/daily-driver/)**
 
-> **Status: PAUSED, and no longer the flagship build.** First Chair — the
+> **Status: back in active design since December 2026, and not the flagship build.** First Chair — the
 > **on-ear** sibling — replaced Daily Driver as makerphones' flagship on
-> **2026-08-06**. Daily Driver is being *resequenced, not abandoned*: it is a
-> legitimate second product and the work in it is real.
+> **2026-08-06**. Daily Driver was paused then and picked up again
+> in December 2026, rebuilt around a 50 mm driver.
 > **[→ First Chair](https://github.com/makerphones/first-chair)**
 >
 > The reason is the bill of materials, not the design. Daily Driver needs roughly
