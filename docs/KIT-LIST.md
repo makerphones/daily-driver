@@ -20,7 +20,7 @@ hardware are in [`BOM.md`](../BOM.md); this list doesn't repeat them.
 | Solder: 63/37 or SAC, 0.5 to 0.8 mm, with flux | ✓ | ~$15 | |
 | Flux pen, solder wick | ✓ | ~$10 | |
 | Thin stranded wire (28 to 30 AWG), heat shrink | ✓ | ~$10 | |
-| A 3.5 mm cable that fits the housing socket | ☐ | check the box | socket type unknown until it arrives |
+| A cable that fits the housing socket | ✓ | | Jamey has plenty (2026-12-15); socket type unknown until it arrives |
 | Digital calipers, 150 mm | ✓ | ~$25 | every measurement in the CAD comes from these |
 | Multimeter | ☐ | | driver resistance; also the impedance jig resistor |
 | Tweezers, small flush cutters, hobby knife | ✓ | ~$20 | cutting damping and foam |
