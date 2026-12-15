@@ -45,6 +45,16 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
 | C | **In the Daily Driver cup** on the EARS Pro, then tuning | The first printed cup and baffle | Waits on a printer |
 
 - A and B use the same plate and the same setup for every driver, so results compare from driver to driver.
+- **Step B fixture, his design (2026-12-14):** a printed test cup that stands in for a cup and pad, made of
+  rigid plastic so every seat on the EARS is the same. The driver mounts on a swappable plate (the adapter
+  ring idea: one cup, a plate per driver size). A rigid ring won't leak or damp like a foam pad, so it's for
+  comparing drivers with each other, not for final tuning. Possible addition: a small, fixed leak hole, so
+  the bass looks more like a real pad's.
+- **Reference driver:** something kept unmodified in the same cup and measured every session, so a change in
+  the rig shows up before it's mistaken for a difference in a driver. His idea is an HD 650 or similar. The
+  catch: it has to be one we can mount on our plate and buy again. The HD 600 family driver comes built into
+  its own baffle, and no current listing for it was found. One untouched Peerless kept as the "golden" unit
+  is the easy choice. Open, his call.
 - The plate is a new fixture: when it's first used, it gets an entry in `warren-labs/measurements/RIG.md`,
   and its captures are kept apart from the headphone corpus.
 - To measure for the plate: the EARS Pro coupler face (outer size, flat area, how a headphone pad seats).
