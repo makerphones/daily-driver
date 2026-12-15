@@ -50,10 +50,18 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
 - To measure for the plate: the EARS Pro coupler face (outer size, flat area, how a headphone pad seats).
 - Optional, his plywood baffle: 12 × 12 in, about 1.5 in thick, rounded back edge, takes a printed plate about
   4 in across. It answers a different question from step B: the driver on its own in open air, which is how
-  Peerless drew its datasheet curve (2.83 V at 1 m). Step B is what predicts the headphone. Limits (estimates):
-  a 12 in baffle only acts like an infinite one above roughly 1 kHz, the 4 × 6 × 8 ft room adds reflections,
-  and it needs a measurement mic separate from the EARS. Use it to check the driver against its datasheet,
-  not to tune.
+  Peerless drew its datasheet curve (2.83 V at 1 m). Step B is what predicts the headphone. Limits: by the common
+  rule of thumb (baffle step near 4,560 ÷ width in inches Hz) a 12 in baffle stops acting infinite below about
+  380 Hz (an earlier note here said 1 kHz, which was wrong). The IEC 60268-5 standard baffle is roughly
+  1.35 × 1.65 m (per a diyAudio thread, not the standard's text). Reaching the Peerless's 64 Hz Fs would take a
+  baffle about 6 ft wide, and the 4 × 6 × 8 ft room's reflections would spoil the low end anyway, so a bigger
+  baffle isn't worth building. The mic is his **Dayton EMM-6** (XLR, serial 8797, Dayton's cal file; the USB
+  one is unreliable), already used for the room (`hq/SPACES.md`). Use the baffle to check a driver against its
+  datasheet above a few hundred hertz, not to tune.
+- **Donor headphone (his idea, 2026-12-14):** a stock headphone whose cups, headband, yokes and pads we keep,
+  swapping in our printed baffle and driver. A faster test bed than printing the whole Daily Driver.
+  His words: *"Finding the right headphone for this is going to be interesting."* Candidates in the next
+  section of this conversation's notes are unverified until a teardown is checked.
 - Caliper changes these steps need are logged in `~/Projects/caliper/docs/BACKLOG.md` (impedance, raw driver
   numbers, a fixture field on every capture).
 
