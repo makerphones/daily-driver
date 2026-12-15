@@ -22,7 +22,7 @@ hardware are in [`BOM.md`](../BOM.md); this list doesn't repeat them.
 | Thin stranded wire (28 to 30 AWG), heat shrink | ✓ | ~$10 | |
 | A cable that fits the housing socket | ✓ | | Jamey has plenty (2026-12-15); socket type unknown until it arrives |
 | Digital calipers, 150 mm | ✓ | ~$25 | every measurement in the CAD comes from these |
-| Multimeter | ☐ | | driver resistance; also the impedance jig resistor |
+| Multimeter | ✓ | | driver resistance; also the impedance jig resistor |
 | Tweezers, small flush cutters, hobby knife | ✓ | ~$20 | cutting damping and foam |
 | Small scissors and a circle cutter or punches (6 to 40 mm) | ☐ | ~$20 | round damping discs, foam rings |
 | Glue: CA (thin and gel), and a removable one (rubber cement or Blu Tack) | ☐ | ~$15 | removable for tuning tests, CA once final |
