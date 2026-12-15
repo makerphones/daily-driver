@@ -54,7 +54,12 @@ Same order for every later driver (his Kingstate samples, Pablo's 40 mm and olde
   the rig shows up before it's mistaken for a difference in a driver. His idea is an HD 650 or similar. The
   catch: it has to be one we can mount on our plate and buy again. The HD 600 family driver comes built into
   its own baffle, and no current listing for it was found. One untouched Peerless kept as the "golden" unit
-  is the easy choice. Open, his call.
+  is the easy choice. Open, his call. **His reply, 2026-12-14:** a Beyerdynamic could still be a good
+  reference; *"I have a bunch of those parts we could play with and I could buy one for testing if it makes
+  sense. But, it's not a screw in baffle."*
+- **How many Peerless (recommendation, not decided):** 5 to start: 2 for the first headphone, 1 untouched
+  reference, 1 to take apart, 1 spare. $53.45 at $10.69 each, before shipping. Buy 5 more only when measuring
+  unit-to-unit variation is next; ten units is a fair sample to publish. He offered 4 to 10.
 - The plate is a new fixture: when it's first used, it gets an entry in `warren-labs/measurements/RIG.md`,
   and its captures are kept apart from the headphone corpus.
 - To measure for the plate: the EARS Pro coupler face (outer size, flat area, how a headphone pad seats).
